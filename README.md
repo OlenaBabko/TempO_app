@@ -16,3 +16,14 @@ Developed to replace manual data collection and Excel-based calculations with an
 The application was successfully used at a real sporting event, processing results for 52 participants across 6 stations.
 
 ## Business Impact
+Previously, results processing required several hours of manual work by multiple people and was frequently affected by typos, data entry errors, and calculation mistakes.
+
+The developed solution addresses these challenges by:
+- Reducing data processing and reporting time.
+- Eliminating repetitive manual work.
+- Minimizing human errors and improving data accuracy.
+- Enabling faster publication of official competition results.
+
+## Key Features
+
+
