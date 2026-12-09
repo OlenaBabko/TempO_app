@@ -25,5 +25,12 @@ The developed solution addresses these challenges by:
 - Enabling faster publication of official competition results.
 
 ## Key Features
+- Offline-capable Progressive Web App (PWA) for data collection.
+- Automated CSV data extraction and consolidation.
+- Data cleaning, transformation, and validation.
+- Configurable scoring rules and exclusion of invalidated tasks or stations.
+- Automated score calculation and participant ranking.
+- Generation of Excel reports using an official competition protocol template.
 
+## Data Pipeline
 
