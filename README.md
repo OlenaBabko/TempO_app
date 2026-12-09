@@ -42,4 +42,6 @@ The developed solution addresses these challenges by:
 </p>
 
 ## Data Pipeline
+Data Collection → CSV Export → Data Cleaning & Validation → Data Transformation → Scoring & Ranking → Excel Reporting
 
+Tech Stack
