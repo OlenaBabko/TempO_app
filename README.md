@@ -37,5 +37,9 @@ The developed solution addresses these challenges by:
 - Automated score calculation and participant ranking.
 - Generation of Excel reports using an official competition protocol template.
 
+<p align="center">
+  <img src="screens/04_ranking.png" width="800">
+</p>
+
 ## Data Pipeline
 
