@@ -24,6 +24,11 @@ The developed solution addresses these challenges by:
 - Minimizing human errors and improving data accuracy.
 - Enabling faster publication of official competition results.
 
+  <p align="center">
+  <img src="screens/02_input.png" width="260">
+  <img src="screens/03_confirm_save_export.png" width="290">
+</p>
+
 ## Key Features
 - Offline-capable Progressive Web App (PWA) for data collection.
 - Automated CSV data extraction and consolidation.
